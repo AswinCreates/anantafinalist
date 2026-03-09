@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/output.css">
+    <title>You Did It</title>
+</head>
+
+<body class="min-h-screen bg-linear-to-br from-zinc-900 via-slate-950 to-zinc-900 text-white">
+
+    <audio id="bgMusic">
+        <source src="background-music.mp3" type="audio/mpeg">
+    </audio>
+
+    <audio id="flipSound">
+        <source src="./assets/freesound_community-page-flip-47177.mp3" type="audio/mpeg">
+    </audio>
+
+    <main class="max-w-6xl mx-auto mt-32 px-4">
+        <div class="border-4 border-lime-800 border-dashed p-4">
+            <div class="border-4 border-orange-800 rounded-xl">
+
+                <div class="flex justify-between items-center p-4">
+                    <p class="text-4xl md:text-5xl font-mono">FREE FIRE</p>
+                    <img src="https://anantagsfcu.in/assets/new_logo-B0hY9nV5.png" class="w-40 md:w-56">
+                </div>
+
+                <p class="text-4xl md:text-5xl font-mono text-center mb-6 font-extrabold">FINALIST 🔥</p>
+
+                <div class="border-4 border-orange-800 rounded-xl m-4
+                  grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4
+                  place-items-center gap-6 p-6">
+
+                    <div onclick="flipCard(this)"
+                        class="card group w-[190px] h-[260px] cursor-pointer [perspective:1200px]">
+                        <div
+                            class="inner relative w-full h-full duration-700 ease-in-out [transform-style:preserve-3d] group-hover:scale-105">
+                            <div
+                                class="absolute inset-0 rounded-xl flex items-center justify-center font-mono text-lg border-2 border-dashed border-lime-400 bg-linear-to-br from-slate-800 to-slate-950 [backface-visibility:hidden]">
+                                Click To Reveal
+                            </div>
+                            <div
+                                class="absolute inset-0 rounded-xl flex flex-col items-center justify-center gap-2 border-2 border-orange-400 bg-linear-to-br from-orange-700 to-zinc-950 rotate-y-180 [backface-visibility:hidden]">
+                                <div
+                                    class="w-20 h-20 rounded-lg bg-zinc-800 flex items-center justify-center text-xs text-zinc-400">
+                                    IMAGE
+                                </div>
+                                <p class="text-xl font-mono">Team Alpha</p>
+                                <p class="text-sm text-zinc-300">Total Points: 128</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div onclick="flipCard(this)"
+                        class="card group w-[190px] h-[260px] cursor-pointer [perspective:1200px]">
+                        <div
+                            class="inner relative w-full h-full duration-700 ease-in-out [transform-style:preserve-3d] group-hover:scale-105">
+                            <div
+                                class="absolute inset-0 rounded-xl flex items-center justify-center font-mono text-lg border-2 border-dashed border-lime-400 bg-linear-to-br from-slate-800 to-slate-950 [backface-visibility:hidden]">
+                                Click To Reveal
+                            </div>
+                            <div
+                                class="absolute inset-0 rounded-xl flex flex-col items-center justify-center gap-2 border-2 border-orange-400 bg-linear-to-br from-orange-700 to-zinc-950 rotate-y-180 [backface-visibility:hidden]">
+                                <div
+                                    class="w-20 h-20 rounded-lg bg-zinc-800 flex items-center justify-center text-xs text-zinc-400">
+                                    IMAGE
+                                </div>
+                                <p class="text-xl font-mono">Team Blaze</p>
+                                <p class="text-sm text-zinc-300">Total Points: 121</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div onclick="flipCard(this)"
+                        class="card group w-[190px] h-[260px] cursor-pointer [perspective:1200px]">
+                        <div
+                            class="inner relative w-full h-full duration-700 ease-in-out [transform-style:preserve-3d] group-hover:scale-105">
+                            <div
+                                class="absolute inset-0 rounded-xl flex items-center justify-center font-mono text-lg border-2 border-dashed border-lime-400 bg-linear-to-br from-slate-800 to-slate-950 [backface-visibility:hidden]">
+                                Click To Reveal
+                            </div>
+                            <div
+                                class="absolute inset-0 rounded-xl flex flex-col items-center justify-center gap-2 border-2 border-orange-400 bg-linear-to-br from-orange-700 to-zinc-950 rotate-y-180 [backface-visibility:hidden]">
+                                <div
+                                    class="w-20 h-20 rounded-lg bg-zinc-800 flex items-center justify-center text-xs text-zinc-400">
+                                    IMAGE
+                                </div>
+                                <p class="text-xl font-mono">Team Vortex</p>
+                                <p class="text-sm text-zinc-300">Total Points: 116</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div onclick="flipCard(this)"
+                        class="card group w-[190px] h-[260px] cursor-pointer [perspective:1200px]">
+                        <div
+                            class="inner relative w-full h-full duration-700 ease-in-out [transform-style:preserve-3d] group-hover:scale-105">
+                            <div
+                                class="absolute inset-0 rounded-xl flex items-center justify-center font-mono text-lg border-2 border-dashed border-lime-400 bg-linear-to-br from-slate-800 to-slate-950 [backface-visibility:hidden]">
+                                Click To Reveal
+                            </div>
+                            <div
+                                class="absolute inset-0 rounded-xl flex flex-col items-center justify-center gap-2 border-2 border-orange-400 bg-linear-to-br from-orange-700 to-zinc-950 rotate-y-180 [backface-visibility:hidden]">
+                                <div
+                                    class="w-20 h-20 rounded-lg bg-zinc-800 flex items-center justify-center text-xs text-zinc-400">
+                                    IMAGE
+                                </div>
+                                <p class="text-xl font-mono">Team Nova</p>
+                                <p class="text-sm text-zinc-300">Total Points: 110</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div onclick="flipCard(this)"
+                        class="card group w-[190px] h-[260px] cursor-pointer [perspective:1200px]">
+                        <div
+                            class="inner relative w-full h-full duration-700 ease-in-out [transform-style:preserve-3d] group-hover:scale-105">
+                            <div
+                                class="absolute inset-0 rounded-xl flex items-center justify-center font-mono text-lg border-2 border-dashed border-lime-400 bg-linear-to-br from-slate-800 to-slate-950 [backface-visibility:hidden]">
+                                Click To Reveal
+                            </div>
+                            <div
+                                class="absolute inset-0 rounded-xl flex flex-col items-center justify-center gap-2 border-2 border-orange-400 bg-linear-to-br from-orange-700 to-zinc-950 rotate-y-180 [backface-visibility:hidden]">
+                                <div
+                                    class="w-20 h-20 rounded-lg bg-zinc-800 flex items-center justify-center text-xs text-zinc-400">
+                                    IMAGE
+                                </div>
+                                <p class="text-xl font-mono">Team Nova</p>
+                                <p class="text-sm text-zinc-300">Total Points: 110</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div onclick="flipCard(this)"
+                        class="card group w-[190px] h-[260px] cursor-pointer [perspective:1200px]">
+                        <div
+                            class="inner relative w-full h-full duration-700 ease-in-out [transform-style:preserve-3d] group-hover:scale-105">
+                            <div
+                                class="absolute inset-0 rounded-xl flex items-center justify-center font-mono text-lg border-2 border-dashed border-lime-400 bg-linear-to-br from-slate-800 to-slate-950 [backface-visibility:hidden]">
+                                Click To Reveal
+                            </div>
+                            <div
+                                class="absolute inset-0 rounded-xl flex flex-col items-center justify-center gap-2 border-2 border-orange-400 bg-linear-to-br from-orange-700 to-zinc-950 rotate-y-180 [backface-visibility:hidden]">
+                                <div
+                                    class="w-20 h-20 rounded-lg bg-zinc-800 flex items-center justify-center text-xs text-zinc-400">
+                                    IMAGE
+                                </div>
+                                <p class="text-xl font-mono">Team Nova</p>
+                                <p class="text-sm text-zinc-300">Total Points: 110</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div onclick="flipCard(this)"
+                        class="card group w-[190px] h-[260px] cursor-pointer [perspective:1200px]">
+                        <div
+                            class="inner relative w-full h-full duration-700 ease-in-out [transform-style:preserve-3d] group-hover:scale-105">
+                            <div
+                                class="absolute inset-0 rounded-xl flex items-center justify-center font-mono text-lg border-2 border-dashed border-lime-400 bg-linear-to-br from-slate-800 to-slate-950 [backface-visibility:hidden]">
+                                Click To Reveal
+                            </div>
+                            <div
+                                class="absolute inset-0 rounded-xl flex flex-col items-center justify-center gap-2 border-2 border-orange-400 bg-linear-to-br from-orange-700 to-zinc-950 rotate-y-180 [backface-visibility:hidden]">
+                                <div
+                                    class="w-20 h-20 rounded-lg bg-zinc-800 flex items-center justify-center text-xs text-zinc-400">
+                                    IMAGE
+                                </div>
+                                <p class="text-xl font-mono">Team Nova</p>
+                                <p class="text-sm text-zinc-300">Total Points: 110</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div onclick="flipCard(this)"
+                        class="card group w-[190px] h-[260px] cursor-pointer [perspective:1200px]">
+                        <div
+                            class="inner relative w-full h-full duration-700 ease-in-out [transform-style:preserve-3d] group-hover:scale-105">
+                            <div
+                                class="absolute inset-0 rounded-xl flex items-center justify-center font-mono text-lg border-2 border-dashed border-lime-400 bg-linear-to-br from-slate-800 to-slate-950 [backface-visibility:hidden]">
+                                Click To Reveal
+                            </div>
+                            <div
+                                class="absolute inset-0 rounded-xl flex flex-col items-center justify-center gap-2 border-2 border-orange-400 bg-linear-to-br from-orange-700 to-zinc-950 rotate-y-180 [backface-visibility:hidden]">
+                                <div
+                                    class="w-20 h-20 rounded-lg bg-zinc-800 flex items-center justify-center text-xs text-zinc-400">
+                                    IMAGE
+                                </div>
+                                <p class="text-xl font-mono">Team Nova</p>
+                                <p class="text-sm text-zinc-300">Total Points: 110</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div onclick="flipCard(this)"
+                        class="card group w-[190px] h-[260px] cursor-pointer [perspective:1200px]">
+                        <div
+                            class="inner relative w-full h-full duration-700 ease-in-out [transform-style:preserve-3d] group-hover:scale-105">
+                            <div
+                                class="absolute inset-0 rounded-xl flex items-center justify-center font-mono text-lg border-2 border-dashed border-lime-400 bg-linear-to-br from-slate-800 to-slate-950 [backface-visibility:hidden]">
+                                Click To Reveal
+                            </div>
+                            <div
+                                class="absolute inset-0 rounded-xl flex flex-col items-center justify-center gap-2 border-2 border-orange-400 bg-linear-to-br from-orange-700 to-zinc-950 rotate-y-180 [backface-visibility:hidden]">
+                                <div
+                                    class="w-20 h-20 rounded-lg bg-zinc-800 flex items-center justify-center text-xs text-zinc-400">
+                                    IMAGE
+                                </div>
+                                <p class="text-xl font-mono">Team Nova</p>
+                                <p class="text-sm text-zinc-300">Total Points: 110</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div onclick="flipCard(this)"
+                        class="card group w-[190px] h-[260px] cursor-pointer [perspective:1200px]">
+                        <div
+                            class="inner relative w-full h-full duration-700 ease-in-out [transform-style:preserve-3d] group-hover:scale-105">
+                            <div
+                                class="absolute inset-0 rounded-xl flex items-center justify-center font-mono text-lg border-2 border-dashed border-lime-400 bg-linear-to-br from-slate-800 to-slate-950 [backface-visibility:hidden]">
+                                Click To Reveal
+                            </div>
+                            <div
+                                class="absolute inset-0 rounded-xl flex flex-col items-center justify-center gap-2 border-2 border-orange-400 bg-linear-to-br from-orange-700 to-zinc-950 rotate-y-180 [backface-visibility:hidden]">
+                                <div
+                                    class="w-20 h-20 rounded-lg bg-zinc-800 flex items-center justify-center text-xs text-zinc-400">
+                                    IMAGE
+                                </div>
+                                <p class="text-xl font-mono">Team Nova</p>
+                                <p class="text-sm text-zinc-300">Total Points: 110</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div onclick="flipCard(this)"
+                        class="card group w-[190px] h-[260px] cursor-pointer [perspective:1200px]">
+                        <div
+                            class="inner relative w-full h-full duration-700 ease-in-out [transform-style:preserve-3d] group-hover:scale-105">
+                            <div
+                                class="absolute inset-0 rounded-xl flex items-center justify-center font-mono text-lg border-2 border-dashed border-lime-400 bg-linear-to-br from-slate-800 to-slate-950 [backface-visibility:hidden]">
+                                Click To Reveal
+                            </div>
+                            <div
+                                class="absolute inset-0 rounded-xl flex flex-col items-center justify-center gap-2 border-2 border-orange-400 bg-linear-to-br from-orange-700 to-zinc-950 rotate-y-180 [backface-visibility:hidden]">
+                                <div
+                                    class="w-20 h-20 rounded-lg bg-zinc-800 flex items-center justify-center text-xs text-zinc-400">
+                                    IMAGE
+                                </div>
+                                <p class="text-xl font-mono">Team Nova</p>
+                                <p class="text-sm text-zinc-300">Total Points: 110</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div onclick="flipCard(this)"
+                        class="card group w-[190px] h-[260px] cursor-pointer [perspective:1200px]">
+                        <div
+                            class="inner relative w-full h-full duration-700 ease-in-out [transform-style:preserve-3d] group-hover:scale-105">
+                            <div
+                                class="absolute inset-0 rounded-xl flex items-center justify-center font-mono text-lg border-2 border-dashed border-lime-400 bg-linear-to-br from-slate-800 to-slate-950 [backface-visibility:hidden]">
+                                Click To Reveal
+                            </div>
+                            <div
+                                class="absolute inset-0 rounded-xl flex flex-col items-center justify-center gap-2 border-2 border-orange-400 bg-linear-to-br from-orange-700 to-zinc-950 rotate-y-180 [backface-visibility:hidden]">
+                                <div
+                                    class="w-20 h-20 rounded-lg bg-zinc-800 flex items-center justify-center text-xs text-zinc-400">
+                                    IMAGE
+                                </div>
+                                <p class="text-xl font-mono">Team Nova</p>
+                                <p class="text-sm text-zinc-300">Total Points: 110</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                
+            </div>
+        </div>
+    </main>
+    <div class="mt-10 flex justify-center">
+        <a href="https://docs.google.com/spreadsheets/d/11YVgOcdmAubWJ8kowIDllqxcDQnyBK7Qo2jyukzHwMY/edit?usp=sharing" target="_blank" class="px-6 py-3 rounded-xl bg-linear-to-r from-orange-600 to-red-700
+      hover:from-orange-500 hover:to-red-600
+      font-mono text-lg transition transform hover:scale-105
+      shadow-lg shadow-orange-900/40">
+            📄 Points Table
+        </a>
+    </div>
+
+    <div class="mt-14 max-w-3xl mx-auto text-center px-4 mb-10 bg-gray-900 rounded-2xl outline-gray-700 outline-1">
+        <p class="text-xl md:text-2xl font-mono text-orange-400 mb-4 flex-nowrap">
+            To Every Warrior Who Fought 💛 - A Special Message From "Co-ordinator & Volunteer"
+        </p>
+        <p class="text-sm md:text-base text-zinc-300 leading-relaxed font-mono">
+            Not every squad reaches the finals, but every player who entered the battleground
+            showed courage, skill, and passion. Your effort and determination matter.
+            Losses shape champions. Learn, grind harder, and return stronger next year.
+            The battlefield will remember you.
+        </p>
+    </div>
+    
+    <script>
+    const flipSound = document.getElementById("flipSound");
+    const bgMusic = document.getElementById("bgMusic");
+
+    function flipCard(card) {
+        if (bgMusic.paused) {
+            bgMusic.volume = 0.3;
+            bgMusic.play().catch(() => {});
+        }
+
+        flipSound.currentTime = 0;
+        flipSound.play();
+
+        card.querySelector(".inner").classList.toggle("rotate-y-180");
+    }
+</script>
+
+</body>
+
+</html>
